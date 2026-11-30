@@ -12,7 +12,7 @@
 
   //****SELECTINg FROM stock******
 
-$id = $_GET['id'];
+$id = (int)$_GET['id'];
 
 $invoice_number = $_GET['invoice_number'];
 
